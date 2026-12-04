@@ -250,3 +250,13 @@ From the [Saudi Photos Hub](https://cc.spa.gov.sa) of the Saudi Press Agency (و
 | `photos/spa-91660.jpg` | مبانٍ مطلة على ساحل مدينة جدة | [واس](https://cc.spa.gov.sa/ar/news/91655) |
 | `photos/spa-48738.jpg` | قافلة من الجمال تعبر رمال العلا، وأمامها مركبة حديثة تجسّد تلاقي الأصالة والمعاصرة في مشهد واحد | [واس](https://cc.spa.gov.sa/ar/news/48736) |
 | `photos/spa-28784.jpg` | مصلّى جبل شدا الأعلى في الباحة | [واس](https://cc.spa.gov.sa/ar/news/28782) |
+| `photos/spa-62154.jpg` | جبال محافظة فيفاء بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/62152) |
+| `photos/spa-85759.jpg` | جبل طويق غرب العاصمة السعودية الرياض | [واس](https://cc.spa.gov.sa/ar/news/85757) |
+| `photos/spa-76270.jpg` | متنزه الخلب بمحافظة المندق | [واس](https://cc.spa.gov.sa/ar/news/76268) |
+| `photos/spa-28116.jpg` | الثلوج تغطي جبل اللوز بمنطقة تبوك | [واس](https://cc.spa.gov.sa/ar/news/28114) |
+| `photos/spa-91632.jpg` | نافورة الملك فهد بمدينة جدة غرب المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/91627) |
+| `photos/spa-28773.jpg` | صخرة "العروسة" جنوب العلا | [واس](https://cc.spa.gov.sa/ar/news/28771) |
+| `photos/spa-28120.jpg` | غابة رغدان بمنطقة الباحة | [واس](https://cc.spa.gov.sa/ar/news/28118) |
+| `photos/spa-75133.jpg` | تضاريس بمحمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/75131) |
+| `photos/spa-87275.jpg` | الغيوم تغطي شاطئ مدينة جدة | [واس](https://cc.spa.gov.sa/ar/news/87273) |
+| `photos/spa-28083.jpg` | العلا خلال إطلاق حملة "صيف لم يرو" | [واس](https://cc.spa.gov.sa/ar/news/28081) |
