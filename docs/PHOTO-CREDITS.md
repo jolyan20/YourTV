@@ -260,3 +260,13 @@ From the [Saudi Photos Hub](https://cc.spa.gov.sa) of the Saudi Press Agency (و
 | `photos/spa-75133.jpg` | تضاريس بمحمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/75131) |
 | `photos/spa-87275.jpg` | الغيوم تغطي شاطئ مدينة جدة | [واس](https://cc.spa.gov.sa/ar/news/87273) |
 | `photos/spa-28083.jpg` | العلا خلال إطلاق حملة "صيف لم يرو" | [واس](https://cc.spa.gov.sa/ar/news/28081) |
+| `photos/spa-82219.jpg` | نخيل بمحافظة حقل | [واس](https://cc.spa.gov.sa/ar/news/82217) |
+| `photos/spa-82215.jpg` | جمال الطبيعة بمحافظة حقل | [واس](https://cc.spa.gov.sa/ar/news/82213) |
+| `photos/spa-27434.jpg` | بيوت الطين بمحافظة العقيق في منطقة الباحة | [واس](https://cc.spa.gov.sa/ar/news/27432) |
+| `photos/spa-57210.jpg` | إحدى حدائق محافظة أبو عريش بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/57208) |
+| `photos/spa-82211.jpg` | إحدى وجهات الترفيه الصيفي في العاصمة الرياض | [واس](https://cc.spa.gov.sa/ar/news/82209) |
+| `photos/spa-80155.jpg` | الواجهة البحرية لجدة | [واس](https://cc.spa.gov.sa/ar/news/80153) |
+| `photos/spa-28079.jpg` | العلا أرض الحضارات وأكبر متحف مفتوح في العالم | [واس](https://cc.spa.gov.sa/ar/news/28077) |
+| `photos/spa-50170.jpg` | صخرة "وادي لجب" بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/50168) |
+| `photos/spa-70303.jpg` | نافورة الملك فهد في جدة غرب السعودية لحظة غروب الشمس | [واس](https://cc.spa.gov.sa/ar/news/70301) |
+| `photos/spa-48745.jpg` | غروب الشمس من الكورنيش الشمالي في منطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/48743) |
