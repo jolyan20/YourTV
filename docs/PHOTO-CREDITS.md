@@ -270,3 +270,13 @@ From the [Saudi Photos Hub](https://cc.spa.gov.sa) of the Saudi Press Agency (و
 | `photos/spa-50170.jpg` | صخرة "وادي لجب" بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/50168) |
 | `photos/spa-70303.jpg` | نافورة الملك فهد في جدة غرب السعودية لحظة غروب الشمس | [واس](https://cc.spa.gov.sa/ar/news/70301) |
 | `photos/spa-48745.jpg` | غروب الشمس من الكورنيش الشمالي في منطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/48743) |
+| `photos/spa-76748.jpg` | القمر يزيّن سماء العاصمة السعودية الرياض | [واس](https://cc.spa.gov.sa/ar/news/76746) |
+| `photos/spa-48681.jpg` | الطريق المتعرج بين الجبال بعقبة الصلالة في منطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/48679) |
+| `photos/spa-57001.jpg` | شروق الشمس من خلف برج "مجدول" بمنطقة الرياض | [واس](https://cc.spa.gov.sa/ar/news/56999) |
+| `photos/spa-62222.jpg` | غروب الشمس في المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/62220) |
+| `photos/spa-68071.jpg` | أحد المباني التراثية في جدة التاريخية | [واس](https://cc.spa.gov.sa/ar/news/68069) |
+| `photos/spa-48130.jpg` | السحب تعانق الجبل الأسود من أعلى المرتفعات في منطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/48128) |
+| `photos/spa-50142.jpg` | "حافة العالم" معلم طبيعي على أطراف الرياض عاصمة المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/50140) |
+| `photos/spa-59299.jpg` | تشكيلات صخرية في محمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/59297) |
+| `photos/spa-68067.jpg` | مبانٍ ومسطحات خضراء حول مسطح مائي في جدة التاريخية | [واس](https://cc.spa.gov.sa/ar/news/68065) |
+| `photos/spa-28192.jpg` | جزيرة فرسان بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/28190) |
