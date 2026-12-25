@@ -280,3 +280,13 @@ From the [Saudi Photos Hub](https://cc.spa.gov.sa) of the Saudi Press Agency (و
 | `photos/spa-59299.jpg` | تشكيلات صخرية في محمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/59297) |
 | `photos/spa-68067.jpg` | مبانٍ ومسطحات خضراء حول مسطح مائي في جدة التاريخية | [واس](https://cc.spa.gov.sa/ar/news/68065) |
 | `photos/spa-28192.jpg` | جزيرة فرسان بمنطقة جازان | [واس](https://cc.spa.gov.sa/ar/news/28190) |
+| `photos/spa-49702.jpg` | ثمرة فراولة بإحدى مزارع العمارية شمال غربي الرياض عاصمة المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/49700) |
+| `photos/spa-59291.jpg` | بيوت طينية تراثية يحيط بها نخيل في محمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/59289) |
+| `photos/spa-68063.jpg` | مبانٍ وممرات للمشاة بمحاذاة مسطح مائي في جدة التاريخية | [واس](https://cc.spa.gov.sa/ar/news/68061) |
+| `photos/spa-59233.jpg` | تشكيل صخري يشبه "أبو الهول" في محمية الملك سلمان بن عبدالعزيز الملكية | [واس](https://cc.spa.gov.sa/ar/news/59229) |
+| `photos/spa-68059.jpg` | ممر للمشاة تحيط به الأشجار في جدة التاريخية | [واس](https://cc.spa.gov.sa/ar/news/68057) |
+| `photos/spa-48667.jpg` | برج الفيصلية في العاصمة السعودية الرياض عند شروق الشمس | [واس](https://cc.spa.gov.sa/ar/news/48665) |
+| `photos/spa-58776.jpg` | محمية عروق بني معارض أول موقع تراث عالمي طبيعي | [واس](https://cc.spa.gov.sa/ar/news/58774) |
+| `photos/spa-62140.jpg` | شعاب مرجانية بكهوف "أبو مدافع" شمال محافظة جدة | [واس](https://cc.spa.gov.sa/ar/news/62137) |
+| `photos/spa-48758.jpg` | شروق الشمس في المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/48756) |
+| `photos/spa-48750.jpg` | غروب الشمس خلف نافورة جدة غربي المملكة العربية السعودية | [واس](https://cc.spa.gov.sa/ar/news/48748) |
